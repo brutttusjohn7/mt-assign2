@@ -1,0 +1,30 @@
+What is the difference between Waterfall Model and Agile Model?
+
+Waterfall model:
+> It is a old model look like a flow of water.
+> Fixed phases: Requirement=>Design=>Development=>Testing=>Deployment=>Maintanence.
+> Difficult to change once finalized.
+> Customer involvement is minimal after requirement phase.
+> Product is delivered at the end.
+
+Agile Model:
+> Its is Iterative and Incremental approach.
+> Multiple short cycles( iteration of Sprints).
+> Changes are easily accepted.
+> Continuous customer involvement.
+> Frequent Product Delivery.
+
+
+2. Difference between Scrum and Kanban?
+
+SCRUM:
+> Its a popular framework that uses fixed length iteration with specific roles(product owner,Scrum master and Development team).
+> Sprint duration can be 2-3 weeks.
+> Sprint planning is mandatory.
+> Delivery at the end of each sprint
+
+KANBAN:
+> It is agile method with no specific roles.
+> No fixed duration
+> No formal planning required
+> Continuous Delivery.
